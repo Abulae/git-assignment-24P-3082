@@ -2,3 +2,8 @@
 
 Name: Yamman Ahmed
 Roll number: 24P-3082
+## How to run
+
+```bash
+javac *.java
+java GradeTracker
